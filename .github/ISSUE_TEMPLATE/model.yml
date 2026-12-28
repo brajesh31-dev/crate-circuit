@@ -1,0 +1,11 @@
+name: Model constraint concern
+description: Report a concrete conservation, feasibility or optimization issue
+title: "[Model]: "
+body:
+  - type: textarea
+    id: matrix
+    attributes:
+      label: Scenario, allocation and expected result
+      description: Identify the synthetic scenario, matrix, relevant constraint and exact mismatch.
+    validations:
+      required: true
