@@ -1,0 +1,11 @@
+name: Allocation workshop issue
+description: Report an interaction or accessibility regression
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include scenario, selected pair, quantity, browser/viewport and expected/actual result. No private inventory or user details.
+    validations:
+      required: true
