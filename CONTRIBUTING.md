@@ -1,0 +1,5 @@
+# Contributing
+
+Prioritize meaningful model correctness, accessibility, usability and transparent limitations. Keep the runtime local and dependency-free. Do not add real personal inventories, private data, third-party participant code/art, official marks, protected media, actual material-processing instructions or unsupported numerical environmental claims. If adding a synthetic scenario, mark it clearly, define precise integer units and compatibility rules, and document the purpose of its constraints.
+
+Use the common inspection function whenever changing the allocation matrix. Preserve integer flow conservation and avoid silently replacing a manual plan. Add tests that distinguish compatibility and capacity conditions; independent oracle checks are valuable for algorithm changes. Use native keyboard-accessible controls, readable counts, explicit empty and error states. Run npm test and the browser harness with existing authorized Chrome, documenting unverified steps. Keep commits focused. Do not create artificial issues/PRs/branches or claim a release without separate rights approval and verified publication.
