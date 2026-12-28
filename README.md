@@ -34,7 +34,7 @@ python3 -m http.server 8000 --directory site
 
 Open http://localhost:8000. The site uses a native ES module and bundles its configuration as one local JSON file, so an HTTP origin is needed. No runtime libraries, credentials, actual inventory upload, browser permissions, backend or build step are required. No fallback stock is fabricated if the configuration cannot load; an error with retry appears and the editable bench is hidden.
 
-The intended canonical Pages URL is https://brajesh31-dev.github.io/crate-circuit/. The URL is a deployment target, not a statement that the site is currently published. Only site/ is deployed.
+The canonical public source preview is live at https://brajesh31-dev.github.io/crate-circuit/. Only site/ is deployed.
 
 ## What the model optimizes
 
@@ -90,7 +90,7 @@ CHROMIUM_PATH=/path/to/existing/chrome npm run test:browser
 
 Eleven Node model/static tests pass. The optimizer is independently checked against exhaustive enumeration of every feasible matrix for 1,296 distinct two-stock/two-request capacity and compatibility cases (all 16 compatibility masks and four capacities each in 0–2). These are separate from the three application scenarios. Tests verify exact expected first-fit/optimum counts, integral capacity invariants, immutable edits, invalid values, filters, source links, CSP, provenance and static canonical files.
 
-The native browser suite is prepared for 1280, 768, 390 and 320 CSS-pixel widths, each in normal and reduced motion, including actual allocation and return, incompatible and fractional rejection, keyboard rack selection, filtering/empty state, first-fit and max-flow replacement, undo, reset, scenario switch, explicit configuration failure/retry and HTTP 404. Local Chromium was unavailable and browser results remain **unverified locally**. No local installation or alternate network route was attempted.
+The native browser suite is prepared for 1280, 768, 390 and 320 CSS-pixel widths, each in normal and reduced motion, including actual allocation and return, incompatible and fractional rejection, keyboard rack selection, filtering/empty state, first-fit and max-flow replacement, undo, reset, scenario switch, explicit configuration failure/retry and HTTP 404. Local Chromium was unavailable and browser results remain **unverified locally**. No local installation or alternate network route was attempted. At exact source commit `0461d7371310d8944d58e976863aae883b3fc4b8`, [the hosted Pages and browser workflow](https://github.com/brajesh31-dev/crate-circuit/actions/runs/52223461339) and [CodeQL](https://github.com/brajesh31-dev/crate-circuit/actions/runs/52223461372) passed. Direct public checks matched exact home, sitemap, robots, scenario JSON and custom 404 bytes; an unknown route returned genuine HTTP 404. Independent live interaction verified first-fit 10/15, exact maximum-flow 14/15 and undo returning to 10/15. All four actual open security alert categories were zero.
 
 The pinned GitHub Actions Pages workflow uses the hosted runner's existing Chrome/Chromium, installs only the explicitly versioned QA library, and requires all browser and model tests before deploying site/ from main. A separate pinned CodeQL workflow analyzes JavaScript and Actions. Project-specific release and licensing approval remain pending; the separately retained release draft is withheld from this preview and inactive, not a workflow dispatch or publication. There is no registry package publication.
 
